@@ -1,0 +1,19 @@
+# Angular
+**/node_modules/
+**/.angular/
+**/dist/
+**/coverage/
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Local secrets and environment files
+**/appsettings.Local.json
+**/secrets.json
+.env
+.env.*
+!.env.example
